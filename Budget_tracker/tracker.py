@@ -34,3 +34,5 @@ def view_summary():
     print(f"Average Amount: ${average:.2f}")
     print(f"Most Frequent Category: {most_frequent}")
     print()
+
+   # I fixed the "Import data" problem I was having at office hours code runs smooth now.-Dimitri D.
